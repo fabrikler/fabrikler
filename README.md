@@ -1,26 +1,21 @@
-# Hi, I'm Carlos
-
-I'm a Software Development Apprentice (FIAE) based in Berlin, transitioning into software engineering after a decade in photography, filmmaking, and creative direction.
-
-**I build systems that move data:** ingesting it from APIs and raw files, validating and transforming it, and making it reliable to use. I care about understanding how things work under the hood and writing software that is simple, reliable, and maintainable.
+### Hi, I'm Carlos
+I'm a software development apprentice based in Berlin, with a particular interest in backend engineering, data pipelines, and building things with and around data. I like turning messy datasets into useful applications and tools, keeping things simple, fast, and reliable.
 
 ### Focus
+- Backend Engineering – APIs, application logic, data modelling
+- Data Processing – validation, transformation, pipelines
+- Systems & Infrastructure Basics – Linux, networking, Docker
 
-- **Backend & Data Engineering:** APIs, data pipelines, validation, transformation
-- **Infrastructure:** Docker, Linux, Proxmox homelab
-
-### Tools I currently work with
-
-- **Python** (Pandas, DuckDB)
-- **SQL** (PostgreSQL, MariaDB)
-- **Rust**: currently learning for backend & data work
+### Currently working with
+- Rust — backend development, CLI tools
+- Python & SQL — data processing and analysis
 
 ### Current projects
 
-#### [■□□] NCS Data Lab
-Exploring the Norwegian Continental Shelf through real-world datasets. A Python and SQL workflow for validation, cleaning, transformation, and analysis with Pandas and DuckDB.
+[■□□] NCS Data Lab
+Exploring Norwegian Continental Shelf datasets through a Rust-based data processing pipeline focused on validation, cleaning, transformation, and analysis.
 
-Includes **CSVCheck**, a command-line tool that inspects raw CSV files for structural and data quality issues before they enter the pipeline.
+Includes CSVCheck, a Rust CLI tool for detecting structural and data quality issues in raw CSV files before they enter the pipeline.
 
 #### [■■■] [notes.carlosmeyer.com](https://notes.carlosmeyer.com)
 My knowledge base for software engineering, databases, networking, and infrastructure.
