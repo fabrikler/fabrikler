@@ -22,7 +22,7 @@ I enjoy designing data models, working with raw datasets, and building tools tha
 
 A Rust-based exploration of maritime data integration, focused on processing heterogeneous datasets from multiple providers, mapping them into common data models, normalising units, and aggregating information.
 
-#### [■□□] CSVCheck
+#### [■□□] Checkrow
 
 A CLI tool built in Rust for validating CSV files and detecting structural inconsistencies, missing values, and data quality issues. Designed to provide a simple and reliable validation step before raw datasets enter data processing pipelines.
 
