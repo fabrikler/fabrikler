@@ -1,21 +1,31 @@
 ### Hi, I'm Carlos
-I'm a software development apprentice based in Berlin, with a particular interest in backend engineering, data pipelines, and building things with and around data. I like turning messy datasets into useful applications and tools, keeping things simple, fast, and reliable.
+
+I'm a software development apprentice based in Berlin, with a growing interest in backend engineering, data processing, and systems.
+
+I enjoy designing data models, working with raw datasets, and building tools that turn data into something useful. I'm particularly interested in understanding how software works beneath the surface and building simple, reliable, and maintainable solutions.
 
 ### Focus
-- Backend Engineering – APIs, application logic, data modelling
-- Data Processing – validation, transformation, pipelines
-- Systems & Infrastructure Basics – Linux, networking, Docker
+
+- **Backend Engineering** — application logic, APIs, data modelling
+- **Data Engineering** — validation, transformation, data pipelines
+- **Systems & Infrastructure** — Linux, networking, containers, databases
 
 ### Currently working with
-- Rust — backend development, CLI tools
-- Python & SQL — data processing and analysis
+
+- **Rust** — backend development, data processing, CLI tools
+- **Python & SQL** — data transformation, automation, analysis
+- **Linux & Docker** — infrastructure and development environments
 
 ### Current projects
 
-[■□□] NCS Data Lab
-Exploring Norwegian Continental Shelf datasets through a Rust-based data processing pipeline focused on validation, cleaning, transformation, and analysis.
+#### [■□□] CargoCricket
 
-Includes CSVCheck, a Rust CLI tool for detecting structural and data quality issues in raw CSV files before they enter the pipeline.
+A Rust-based exploration of maritime data integration, focused on processing heterogeneous datasets from multiple providers, mapping them into common data models, normalising units, and aggregating information.
+
+#### [■□□] CSVCheck
+
+A CLI tool built in Rust for validating CSV files and detecting structural inconsistencies, missing values, and data quality issues. Designed to provide a simple and reliable validation step before raw datasets enter data processing pipelines.
 
 #### [■■■] [notes.carlosmeyer.com](https://notes.carlosmeyer.com)
-My knowledge base for software engineering, databases, networking, and infrastructure.
+
+My personal knowledge base for software engineering, databases, networking, and infrastructure.
